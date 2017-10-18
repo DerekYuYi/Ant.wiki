@@ -204,8 +204,9 @@ pod repo push Modules Modules.podspec
 ```Ruby
     source 'https://github.com/CocoaPods/Specs.git' #官方库地址
     source 'privatePodRepo Source URL' #私有库地址
-    target 'TargetName' dopod 'Modules'
-	end
+    target 'TargetName' do 
+      pod 'Modules'
+    end
 ```
 
 当然可以使用 subspec, 这样可以针对性的导入：
