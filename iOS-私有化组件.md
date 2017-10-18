@@ -126,10 +126,15 @@ pod spec create Modules
 ```	   
 
 **name**: 必须与 Modules.podspec 的 Modules 保持一致，`pod search Modules` 将会以此 name 进行搜索  
-**version**: 组件库的版本号，也可以说是该 .podspec 的版本号，在 `pod search Modules` 搜索出结果后，会显示 Modules 的版本号  
+
+**version**: 组件库的版本号，也可以说是该 .podspec 的版本号，在 `pod search Modules` 搜索出结果后，会显示 Modules 的版本号 
+ 
 **source**: 指定该组件的源代码仓库地址和对应的版本号，注意使用 https 方式指定   
-default_ subspec: 指定默认的子类组件，Modules 中可以依赖管理多个子类组件    
-**source_files**: 源代码在仓库下的路径地址，请存在 Pod 文件夹下，便于规范    
+
+default_ subspec: 指定默认的子类组件，Modules 中可以依赖管理多个子类组件  
+  
+**source_files**: 源代码在仓库下的路径地址，请存在 Pod 文件夹下，便于规范  
+  
 **s.subspec**: 子类组件. 这里虽然说是子类组件，但实质是并没有继承关系。准确的说是领养的关系。当项目中存在多个 targets 时，各个 targets 所需要的组件各不相同，这是每个 targets 就可以索引各自需要的组件. 看代码：  
 
 ```Ruby
