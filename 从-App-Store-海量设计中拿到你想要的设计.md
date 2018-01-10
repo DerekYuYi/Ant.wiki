@@ -10,14 +10,19 @@
 ### 从 iTunes AppStore 中应用取资源
 
   以“喜马拉雅“为例（图标更加丰富点）。iTunes AppStore 为 iPhone, iPad, 和 iPod touch 提供下载源。比如说 iPhone 手机里有的 apps 在 Mac AppStore 上面不一定搜得到。步骤如下：
-  1. 在 Mac 电脑上打开 iTunes, 并且登录 开发者账号（Apple ID）  
+  1. 在 Mac 电脑上打开 iTunes, 并且登录 开发者账号（Apple ID）   
+     [iTunes 登录截图](https://github.com/DerekYuYi/Ant/blob/master/Images/iTunes_Login.png)
   2. 登录之后在 App Store 中搜索 “喜马拉雅”，下载  
   3. 在 `资料库` 中可看到下载完成的应用，右击在 Finder 中显示，可看到以 `喜马拉雅FM 6.3.54.ipa`应用包（以下载的具体版本为主），拷贝此应用包到桌面，并改后缀名`.ipa` 为 `.zip`，生成 `喜马拉雅FM 6.3.54.zip`  
-  4. 解压 `喜马拉雅FM 6.3.54.zip`，生成 `喜马拉雅FM 6.3.54` 文件夹，打开文件夹中的 `Payload`， 显示 `ting`，右键显示`包内容`，图片资源都可以看到
+     [iTunes .ipa 截图](https://github.com/DerekYuYi/Ant/blob/master/Images/iTunes_ipa.png)
+
+  4. 解压 `喜马拉雅FM 6.3.54.zip`，生成 `喜马拉雅FM 6.3.54` 文件夹，打开文件夹中的 `Payload`， 显示 `ting`，右键显示`包内容`，图片资源都可以看到   
+    [iTunes Payload 截图](https://github.com/DerekYuYi/Ant/blob/master/Images/iTunes_Payload.png)    
+    [iTunes Resources 截图](https://github.com/DerekYuYi/Ant/blob/master/Images/iTunes_resources.png)
+
 
  
     
-
 
 
 
